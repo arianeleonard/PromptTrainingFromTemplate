@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "247344237480",
+    "project_id": "play-integrity-poc-7cd08",
+    "storage_bucket": "play-integrity-poc-7cd08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247344237480:android:0a6e229b1d4c3e0cfbab9d",
+        "android_client_info": {
+          "package_name": "com.nventive.internal.flutterappcheckpoc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE4ib2TgIR4bkBzKr7iiKgK4i7zHQek4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
